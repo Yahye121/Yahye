@@ -6,8 +6,8 @@ import time
 from flask import Flask, request
 
 # --- ENV ----
-MAIN_BOT_TOKEN = os.getenv("9257816196:AAGELpfIT3D3Mafn--70n6SkxzI0FTay_tQ")
-OTHER_TOKENS_STR = os.getenv("8728395201:AAGq_Ink0Torpp7fmi1XXt2tuHTDdwuHmAw", "")
+MAIN_BOT_TOKEN = os.getenv("MAIN_BOT_TOKEN")
+OTHER_TOKENS_STR = os.getenv("OTHER_BOT_TOKENS", "")
 
 BOT_TOKENS = [MAIN_BOT_TOKEN]
 if OTHER_TOKENS_STR:
